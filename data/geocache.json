@@ -684,6 +684,16 @@
   "lng": -122.825824756394,
   "at": 1792544712433
  },
+ "6950 analy drive, sebastopol, ca 95472": {
+  "lat": 38.406978751984,
+  "lng": -122.825824756394,
+  "at": 1797057545599
+ },
+ "6950 analy drive, sebastopol, ca, 95472, us": {
+  "lat": 38.406978751984,
+  "lng": -122.825824756394,
+  "at": 1797057502775
+ },
  "700 watertrough rd, sebastopol, ca 95472": {
   "lat": 38.389536665055,
   "lng": -122.851017539562,
@@ -1099,6 +1109,11 @@
   "lng": null,
   "at": 1795209601317
  },
+ "gym": {
+  "lat": null,
+  "lng": null,
+  "at": 1797057465077
+ },
  "heron shadow farm, ross station road, sebastopol, 95472": {
   "lat": null,
   "lng": null,
@@ -1427,7 +1442,7 @@
  "srjc intercultural center, pioneer hall, room 380 - santa rosa campus": {
   "lat": null,
   "lng": null,
-  "at": 1794428200727
+  "at": 1797057491540
  },
  "srjc multicultural museum - santa rosa campus": {
   "lat": null,
