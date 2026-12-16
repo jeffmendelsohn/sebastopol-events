@@ -539,6 +539,11 @@
   "lng": -122.778385021479,
   "at": 1792543450605
  },
+ "465 morris st, sebastopol, ca 95472, usa": {
+  "lat": 38.406556318481,
+  "lng": -122.819866371923,
+  "at": 1797403273090
+ },
  "4676 mayette ave, santa rosa, ca 95405": {
   "lat": 38.4435499,
   "lng": -122.665916,
@@ -1158,6 +1163,11 @@
   "lat": null,
   "lng": null,
   "at": 1797332034857
+ },
+ "holy ghost hall": {
+  "lat": null,
+  "lng": null,
+  "at": 1797403269263
  },
  "intercultural center - santa rosa campus": {
   "lat": null,
