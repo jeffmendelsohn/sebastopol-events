@@ -364,6 +364,11 @@
   "lng": -122.724255837638,
   "at": 1792544717696
  },
+ "2604 ventura avenue, santa rosa, ca 95407": {
+  "lat": 38.465538720686,
+  "lng": -122.724255837638,
+  "at": 1798033289745
+ },
  "2604 ventura aveune, santa rosa, ca 95407": {
   "lat": 38.465538720686,
   "lng": -122.724255837638,
@@ -388,6 +393,11 @@
   "lat": 38.431277972985,
   "lng": -122.881947856994,
   "at": 1792543450964
+ },
+ "282 s high st, sebastopol, ca ca 95472": {
+  "lat": 38.400896206981,
+  "lng": -122.825176037314,
+  "at": 1798033289353
  },
  "282 s high street, sebastopol , ca, 95472, us": {
   "lat": 38.400896206981,
@@ -1373,6 +1383,11 @@
   "lat": null,
   "lng": null,
   "at": 1792544495988
+ },
+ "santa rosa campus, petaluma campus and srjc roseland": {
+  "lat": null,
+  "lng": null,
+  "at": 1798033239377
  },
  "santa rosa charter school for the arts, 756 humboldt street, santa rosa, 95404": {
   "lat": 38.446824950141,
